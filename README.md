@@ -4,7 +4,7 @@
 
 A notebook-based exploration of descriptive statistics, empirical distributions, Pearson and Spearman correlations, visualization and data collection.
 
-Start with [Statistics.ipynb](Statistics.ipynb). The notebook retains the original assignment context and analysis.
+Start with [Statistics.ipynb](statistical-analysis.ipynb). The notebook retains the original assignment context and analysis.
 
 **Tools:** Python · pandas · statistical computing · visualization.
 
